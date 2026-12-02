@@ -7,30 +7,21 @@
 #include <ctype.h>
 #include <math.h>
 
-	int som(){
-		
-		
+int som(){
 	Beep(880, 100);	
-	
 }
 	
-	void Elevar(int N1, int EX, int *R){
-	
-	
-		
+void Elevar(int N1, int EX, int *R){
 	*R=pow(N1,EX);
+}
 	
-	}
-	
-	
-	void main()//programa principal
-	
-{
+	//programa principal
+int main(){
 
-	setlocale(LC_ALL, "Portuguese");//tradução.
+	setlocale(LC_ALL, "Portuguese");//traduï¿½ï¿½o.
 
 	
-//declaração de variaveis .
+//declaraï¿½ï¿½o de variaveis .
 	
 	char C, C1;
 	char dig[50], dig1[50];
@@ -46,7 +37,7 @@
 		NN=0;
 		
 		fflush(stdin);
-		printf("Digite o número que deseja elevar.\r\n");
+		printf("Digite o nï¿½mero que deseja elevar.\r\n");
 	
 			do 
 	{
@@ -60,7 +51,7 @@
 			printf ("%c", C);
 	
 		}
-	 
+
 		else if (C==8&&N)	
 		
 		{
@@ -114,7 +105,7 @@
 	
 	system("cls");
 	
-	printf("Resultado:%d. Número:%d. Expoente:%d.\r\n", R, N1, EX);
+	printf("Resultado:%d. Nï¿½mero:%d. Expoente:%d.\r\n", R, N1, EX);
 	getch();
 	
 	}
